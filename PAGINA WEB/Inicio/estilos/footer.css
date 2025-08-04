@@ -1,0 +1,141 @@
+/* --- FOOTER --- */
+:root {
+  --color-principal: #0A82FF;
+  --color-secundario: #4b27ff;
+  --color-acento: #00FF84;
+  --color-blanco: #ffffff;
+  --color-oscuro: #282e34;
+  --color-gris: #f4f6f9;
+
+  /* --- Tipos fuentes --- */
+  --fuente-titulo: 'Enriqueta', serif;
+  --fuente-parrafo: 'Trirong', serif;
+
+  /* --- Tamaños fuentes --- */
+  --fuente-h1-size: 2rem;
+  /* Tamaño título H1 */
+  --fuente-h2-size: 1.75rem;
+  /* Tamaño título H2 */
+  --fuente-h3-size: 1.5rem;
+  /* Tamaño título H3 */
+  --fuente-h4-size: 1rem;
+  /* Tamaño título H4 */
+  --fuente-p-size: 1rem;
+  /* Tamaño título H3 */
+  --fuente-p-size-small: 0.9rem;
+  /* Tamaño título H3 */
+
+  /* --- Tamaños y espacios --- */
+  --max-container-width: 980px;
+  /* Ancho máximo de los contenedores centrales */
+  --grid-gap: 0;
+  /* Espacio entre elementos en grid */
+}
+
+/* --- FOOTER --- */
+footer {
+  width: 100%;
+  /* Ancho completo */
+  background-color: var(--color-oscuro);
+  color: var(--color-blanco);
+  /* Color de texto en el footer */
+  padding: 25px 0 0 0;
+  /* Espaciado vertical */
+  position: relative;
+  margin-top: 50px;
+}
+
+.footer-container {
+  max-width: var(--max-container-width);
+  /* No excede los 980px dimensión fija */
+  margin: 0 auto;
+  /* Centrado horizontal */
+  padding: 0 20px;
+  /* Espaciado vertical */
+  background-color: var(--color-oscuro);
+}
+
+/* Columnas en el footer */
+.footer-columns {
+  display: flex;
+  /* Flexbox para organizar columnas */
+  flex-wrap: wrap;
+  /* Permite envolver en dispositivos pequeños */
+  gap: var(--grid-gap);
+  /* Espacio entre columnas */
+  margin-bottom: 20px;
+  /* Espaciado inferior */
+}
+
+.footer-column {
+  flex: 1;
+  /* Cada columna ocupa el mismo ancho */
+  min-width: 250px;
+  /* Ancho mínimo por columna */
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+  /* Espacio inferior para el título */
+  color: var(--color-acento);
+}
+
+.footer-column p {
+  font-size: var(--fuente-p-size-small);
+  /* Tamaño texto footer */
+}
+
+.footer-column p a {
+  color: aliceblue;
+}
+
+/* Redes Sociales en Footer */
+.footer-social {
+  text-align: center;
+  /* Centrado de íconos */
+  margin-bottom: 20px;
+  /* Espaciado inferior */
+}
+
+.footer-social img {
+  width: 22px;
+  height: 22px;
+  margin: 0 10px;
+  /* Separación entre iconos */
+  cursor: pointer;
+  /* Cursor pointer */
+  transition: transform 0.3s ease;
+  /* Transición para animación (Animaciones) */
+}
+
+.footer-social img:hover {
+  transform: scale(1.2);
+  /* Aumenta en hover las animaciones */
+}
+
+/* Línea Divisoria en el footer */
+.footer-divider {
+  border-top: 1px solid var(--color-secundario);
+  /* Línea superior */
+  margin: 20px 0;
+  /* Espaciado vertical */
+}
+
+/* Logos adicionales en columnas dentro del footer */
+.footer-logos {
+  display: flex;
+  /* Flexbox para distribuir los logos */
+  justify-content: space-around;
+  /* Distribución equitativa */
+  margin-top: 20px;
+  /* Espacio superior */
+}
+
+.footer-logos img {
+  max-height: 40px;
+  /* Altura máxima para los logos */
+}
+
+.footer-credits a:visited {
+  color: var(--color-blanco);
+}
